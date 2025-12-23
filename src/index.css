@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #FF8A00;
+    --color-secondary: #311F09;
+    --color-accent: #59442B;
+    --color-back: #D0CCC7;
+
+    --spacing-18: 18px;
+
+    --font-header: "Tinos", "serif";
+
+    --text-small: 0.5rem;
+    --text-normal: 0.75rem;
+    --text-large: 0.875rem;
+    --text-header: 2.2rem;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+* {
+    box-sizing: border-box;
+}
